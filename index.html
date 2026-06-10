@@ -15,30 +15,24 @@ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 
 body{
 background:linear-gradient(160deg,#09091f,#24124d,#09091f);
-overflow:hidden;
 color:white;
-height:100vh;
+min-height:100vh;
+overflow-x:hidden;
+overflow-y:auto;
 }
 
 .page{
-position:absolute;
+display:none;
 width:100%;
-height:100vh;
-display:flex;
+min-height:100vh;
+padding:30px 20px 60px;
 flex-direction:column;
-justify-content:center;
+justify-content:flex-start;
 align-items:center;
-padding:25px;
-opacity:0;
-transform:scale(.95);
-transition:.7s;
-pointer-events:none;
 }
 
 .active{
-opacity:1;
-transform:scale(1);
-pointer-events:auto;
+display:flex;
 }
 
 h1{
